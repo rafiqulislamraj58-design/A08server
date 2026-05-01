@@ -157,18 +157,6 @@
       "inStock": true
     },
     {
-      "id": "tile_015",
-      "title": "Graphite Gray Tile",
-      "description": "Dark graphite gray ceramic tile with stone texture",
-      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400",
-      "category": "ceramic",
-      "price": 51.99,
-      "currency": "USD",
-      "dimensions": "60x60 cm",
-      "material": "Ceramic",
-      "inStock": true
-    },
-    {
       "id": "tile_016",
       "title": "Golden Beige Ceramic Tile",
       "description": "Luxurious golden beige ceramic tile with metallic sheen",
